@@ -96,12 +96,6 @@ export const site = {
         photo: "/brand/principals/roman-jaquez.jpg",
       },
       {
-        name: "Kim Wells, CPA",
-        role: "Chief Financial Officer",
-        bio: ["Kim is a New York CPA and entrepreneur focused on financial consulting, contract drafting and advisory, strategic partnerships, and business development across startups, nonprofits, and emerging industries."],
-        photo: "/brand/principals/kim-wells.jpg",
-      },
-      {
         name: "Rebin Mustafa",
         role: "Managing Partner",
         // Bio supplied by Isaac (2026-09-24) — verbatim, with run-together

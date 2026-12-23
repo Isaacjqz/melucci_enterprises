@@ -35,13 +35,13 @@ test.describe("single-page sections", () => {
     }
   });
 
-  test("the principals section shows all six leaders in order, with photos and titles", async ({
+  test("the principals section shows all five leaders in order, with photos and titles", async ({
     page,
   }) => {
     const section = page.locator("section", {
       has: page.locator("#principals-heading"),
     });
-    // exact order: CEO → General Counsel → President → COO → CFO → Managing Partner
+    // exact order: CEO → General Counsel → President → COO → Managing Partner
     await expect(section.getByRole("heading", { level: 3 })).toHaveText(
       site.principals.items.map((p) => p.name)
     );
